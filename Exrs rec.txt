@@ -1,0 +1,9 @@
+Exrs rec
+in cmm,using app folder 
+1.py -m venv myenv
+open myenv folder created in same app folder
+open scripts ,open cmd
+activate command 
+install all libraries if req 
+change directory to main app folder
+execute py app.py

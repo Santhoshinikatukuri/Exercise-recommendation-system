@@ -1,0 +1,34 @@
+/* style.css */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f3; /* Light background color */
+    margin: 0;
+    padding: 20px;
+    text-align: center; /* Center align all text */
+}
+
+h1 {
+    color: #333; /* Dark text color */
+    margin-bottom: 30px; /* Space below the heading */
+}
+
+a {
+    display: inline-block; /* Make link behave like a button */
+    background-color: #4CAF50; /* Green background */
+    color: white; /* White text color */
+    padding: 15px 30px; /* Padding around the text */
+    text-decoration: none; /* Remove underline */
+    border-radius: 5px; /* Rounded corners */
+    transition: background-color 0.3s; /* Smooth transition for hover effect */
+}
+
+a:hover {
+    background-color: #45a049; /* Darker green on hover */
+}
+
+footer {
+    margin-top: 50px; /* Space above footer */
+    font-size: 0.9em; /* Slightly smaller text */
+    color: #777; /* Light gray text color */
+}

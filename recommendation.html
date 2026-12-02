@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise Recommendation</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Select Your Preferences</h1>
+    <form action="{{ url_for('recommendation') }}" method="POST">
+        <label for="body_part">Body Part:</label>
+        <select id="body_part" name="body_part">
+            {% for part in body_parts %}
+                <option value="{{ part }}">{{ part }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="equipment">Equipment:</label>
+        <select id="equipment" name="equipment">
+            {% for equip in equipments %}
+                <option value="{{ equip }}">{{ equip }}</option>
+            {% endfor %}
+        </select>
+
+        <label for="level">Difficulty Level:</label>
+        <select id="level" name="level">
+            {% for level in levels %}
+                <option value="{{ level }}">{{ level }}</option>
+            {% endfor %}
+        </select>
+        
+        <input type="submit" value="Get Recommendation">
+    </form>
+</body>
+</html>

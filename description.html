@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exercise Description</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='description.css') }}">
+
+</head>
+<body>
+    <h1>Exercise: {{ details['Title'] }}</h1>
+    <p><strong>Description:</strong> {{ details['Desc'] }}</p>
+    <p><strong>Type:</strong> {{ details['Type'] }}</p>
+    <p><strong>Level:</strong> {{ details['Level'] }}</p>
+    <p><strong>Body Part:</strong> {{ details['BodyPart'] }}</p>
+    <p><strong>Equipment:</strong> {{ details['Equipment'] }}</p>
+    
+    <form action="" method="POST">
+        <button type="submit" name="feedback" value="1">👍 Like</button>
+        <button type="submit" name="feedback" value="-1">👎 Dislike</button>
+    </form>
+</body>
+</html>
